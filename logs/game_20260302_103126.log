@@ -1,0 +1,5 @@
+2026-03-02 10:31:26,917 - SpaceCar - INFO - Game initialized (cyberpunk mode)
+2026-03-02 10:31:26,940 - SpaceCar - INFO - Started game - Level: Tutorial Grounds, AI: False
+2026-03-02 10:31:26,952 - SpaceCar - INFO - Loaded model: results/best_model.pkl
+2026-03-02 10:31:26,952 - SpaceCar - INFO - Started game - Level: Tutorial Grounds, AI: True
+2026-03-02 10:31:26,962 - SpaceCar - INFO - Training started

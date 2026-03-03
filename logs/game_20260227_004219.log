@@ -1,0 +1,17 @@
+2026-02-27 00:42:19,156 - SpaceCar - INFO - Game initialized (cyberpunk mode)
+2026-02-27 00:42:23,682 - SpaceCar - INFO - Started game - Level: Tutorial Grounds, AI: False
+2026-02-27 00:42:37,239 - SpaceCar - INFO - Episode 0: reward=+3622.30, success=False, steps=800
+2026-02-27 00:42:41,352 - SpaceCar - INFO - Started game - Level: Tutorial Grounds, AI: False
+2026-02-27 00:42:54,912 - SpaceCar - INFO - Episode 0: reward=+1165.62, success=False, steps=800
+2026-02-27 00:42:57,071 - SpaceCar - INFO - Started game - Level: Tutorial Grounds, AI: False
+2026-02-27 00:43:10,636 - SpaceCar - INFO - Episode 0: reward=+5958.80, success=False, steps=800
+2026-02-27 00:43:11,611 - SpaceCar - INFO - Started game - Level: Tutorial Grounds, AI: False
+2026-02-27 00:43:25,190 - SpaceCar - INFO - Episode 0: reward=-965.20, success=False, steps=800
+2026-02-27 00:43:27,162 - SpaceCar - INFO - Started game - Level: Tutorial Grounds, AI: False
+2026-02-27 00:43:40,738 - SpaceCar - INFO - Episode 0: reward=+2820.06, success=False, steps=800
+2026-02-27 00:43:43,238 - SpaceCar - INFO - Started game - Level: Tutorial Grounds, AI: False
+2026-02-27 00:43:56,790 - SpaceCar - INFO - Episode 0: reward=-1481.29, success=False, steps=800
+2026-02-27 00:44:01,100 - SpaceCar - INFO - Started game - Level: Tutorial Grounds, AI: False
+2026-02-27 00:44:14,653 - SpaceCar - INFO - Episode 0: reward=-1389.24, success=False, steps=800
+2026-02-27 00:44:18,771 - SpaceCar - INFO - Started game - Level: Tutorial Grounds, AI: False
+2026-02-27 00:44:32,349 - SpaceCar - INFO - Episode 0: reward=-615.59, success=False, steps=800

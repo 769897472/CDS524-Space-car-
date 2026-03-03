@@ -1,0 +1,27 @@
+2026-02-27 15:33:48,058 - SpaceCar - INFO - Game initialized (cyberpunk mode)
+2026-02-27 15:34:08,445 - SpaceCar - INFO - Started game - Level: Tutorial Grounds, AI: False
+2026-02-27 15:34:22,121 - SpaceCar - INFO - Episode 0: reward=-5075.41, success=False, steps=800
+2026-02-27 15:34:30,471 - SpaceCar - INFO - Started game - Level: Tutorial Grounds, AI: False
+2026-02-27 15:34:35,734 - SpaceCar - INFO - Episode 0: reward=+866.15, success=True, steps=311
+2026-02-27 15:36:33,930 - SpaceCar - INFO - Started game - Level: Rock Field, AI: False
+2026-02-27 15:36:45,803 - SpaceCar - INFO - Episode 0: reward=-380.79, success=False, steps=700
+2026-02-27 15:36:48,200 - SpaceCar - INFO - Started game - Level: Rock Field, AI: False
+2026-02-27 15:36:57,622 - SpaceCar - INFO - Episode 0: reward=+785.66, success=True, steps=556
+2026-02-27 15:37:01,465 - SpaceCar - INFO - Started game - Level: Crater Zone, AI: False
+2026-02-27 15:37:12,475 - SpaceCar - INFO - Episode 0: reward=+1140.62, success=False, steps=650
+2026-02-27 15:37:13,698 - SpaceCar - INFO - Started game - Level: Crater Zone, AI: False
+2026-02-27 15:37:15,742 - SpaceCar - INFO - Episode 0: reward=+93.95, success=False, steps=121
+2026-02-27 15:37:16,881 - SpaceCar - INFO - Started game - Level: Crater Zone, AI: False
+2026-02-27 15:37:24,101 - SpaceCar - INFO - Episode 0: reward=+526.48, success=True, steps=426
+2026-02-27 15:37:25,750 - SpaceCar - INFO - Started game - Level: Crater Zone, AI: False
+2026-02-27 15:37:36,778 - SpaceCar - INFO - Episode 0: reward=+1379.70, success=False, steps=650
+2026-02-27 15:37:38,121 - SpaceCar - INFO - Started game - Level: Crater Zone, AI: False
+2026-02-27 15:37:42,421 - SpaceCar - INFO - Episode 0: reward=+529.30, success=False, steps=254
+2026-02-27 15:37:43,732 - SpaceCar - INFO - Started game - Level: Crater Zone, AI: False
+2026-02-27 15:37:54,757 - SpaceCar - INFO - Episode 0: reward=+246.08, success=False, steps=650
+2026-02-27 15:37:55,674 - SpaceCar - INFO - Started game - Level: Crater Zone, AI: False
+2026-02-27 15:38:06,680 - SpaceCar - INFO - Episode 0: reward=+528.85, success=False, steps=650
+2026-02-27 15:38:07,853 - SpaceCar - INFO - Started game - Level: Crater Zone, AI: False
+2026-02-27 15:38:10,042 - SpaceCar - INFO - Episode 0: reward=+236.19, success=False, steps=129
+2026-02-27 15:38:11,266 - SpaceCar - INFO - Started game - Level: Crater Zone, AI: False
+2026-02-27 15:38:17,319 - SpaceCar - INFO - Episode 0: reward=+1733.92, success=True, steps=357
